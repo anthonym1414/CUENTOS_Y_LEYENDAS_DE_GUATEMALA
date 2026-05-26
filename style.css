@@ -1,0 +1,1385 @@
+/*FONDO DE LA PÁGINA*/
+body {	
+
+/*QUITAR MÁRGENES POR DEFECTO*/	
+	margin: 0;
+	font-family: Arial;
+}  
+
+/*HACE QUE NO SE DESBORDEN LOS ELEMENTOS*/
+* {
+	box-sizing: border-box;
+} 
+
+
+/*ENCABEZADO*/
+header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background: transparent;
+	padding: 15px 40px;
+	position: fixed; /*FIJA EL ENCABEZADO*/
+	width: 100%;
+	top: 0;
+	left: 0;
+	z-index: 1000; /*ASEGURA QUE QUEDE ENCIMA*/
+} 
+
+/*LOGO*/
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+/*TAMAÑO DEL LOGO*/
+.logo img{
+    height:60px;
+}
+
+/*CONTENEDOR DEL TEXTO*/
+.nombre-pag{
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+
+/*TÍTULO DEL SITIO*/
+.nombre-pag h2{
+    margin:0;
+    font-size:16px;
+    color:#FFFFFF;
+    line-height:1.1;
+}
+nav {
+	margin-right: 20px;
+}
+
+/*TAMAÑO DEL MÁRGEN DEL LOGO*/
+.logo img {
+	height: 50px;
+}
+
+/*BOTONES*/
+nav ul {
+	list-style: none;
+	display: flex;
+	gap: 15px;
+}
+
+nav ul li a{
+	text-decoration: none;
+	color: white;
+	background-color: #181818;
+	padding: 8px 15px;
+	border-radius: 20px;
+	transition: 0.3s;
+}
+
+/*CAMBIA COLOR AL PASAR EL CURSOR ENCIMA*/
+nav ul li a:hover {
+	background-color: #5E079C;
+}
+
+/*BANNER DE INICIO 1*/
+.banner-1{
+    Height:100vh;
+    Background-image:url(imagenes/forest.png);
+    Background-size:cover;
+    Background-position:center;
+    Position:relative;
+}
+
+.overlay-1{
+    Width:100%;
+    Height:100%;
+
+    Background:rgba(0,0,0,0.55);
+
+    Display:flex;
+    Justify-content:center;
+    Align-items:center;
+}
+
+.contenido-banner-1{
+    Text-align:center;
+    Color:white;
+}
+
+.contenido-banner-1 h1{
+    text-align: center;
+    color: white;
+    transform: translateY(10px);
+
+    Font-size:90px;
+
+    Letter-spacing:3px;
+
+    Line-height:1.1;
+
+    Text-shadow:3px 3px 10px black;
+}
+
+.linea-1{
+    Width:220px;
+    Height:2px;
+
+    Background:#5E079C;
+
+    Margin:25px auto;
+}
+
+.contenido-banner-1 p{
+    Font-size:24px;
+
+    Margin-bottom:35px;
+}
+
+.boton-1{
+    Padding:15px 35px;
+
+    Background:#5E079C;
+
+    Color:white;
+
+    Text-decoration:none;
+
+    Border-radius:20px;
+
+    Transition:0.3s;
+}
+
+.boton-1:hover{
+    Background:#A927F5;
+}
+
+/*BANNER DE INICIO 2*/
+.banner-2{
+    Height:100vh;
+    Background-image:url(imagenes/forest2.png);
+    Background-size:cover;
+    Background-position:center;
+    Position:relative;
+}
+
+.overlay-2{
+    Width:100%;
+    Height:100%;
+
+    Background:rgba(0,0,0,0.55);
+
+    Display:flex;
+    Justify-content:center;
+    Align-items:center;
+}
+
+.contenido-banner-2{
+    Text-align:center;
+    Color:white;
+}
+
+.contenido-banner-2 h1{
+    text-align: center;
+    color: white;
+    transform: translateY(10px);
+
+    Font-size:90px;
+
+    Letter-spacing:3px;
+
+    Line-height:1.1;
+
+    Text-shadow:3px 3px 10px black;
+}
+
+.linea-2{
+    Width:220px;
+    Height:2px;
+
+    Background:#5E079C;
+
+    Margin:25px auto;
+}
+
+.contenido-banner-2 p{
+    Font-size:24px;
+
+    Margin-bottom:35px;
+}
+
+.boton-2{
+    Padding:15px 35px;
+
+    Background:#5E079C;
+
+    Color:white;
+
+    Text-decoration:none;
+
+    Border-radius:20px;
+
+    Transition:0.3s;
+}
+
+.boton-2:hover{
+    Background:#A927F5;
+}
+
+/*BANNER DE INICIO 3*/
+.banner-3{
+    Height:100vh;
+    Background-image:url(imagenes/forest3.png);
+    Background-size:cover;
+    Background-position:center;
+    Position:relative;
+}
+
+.overlay-3{
+    Width:100%;
+    Height:100%;
+
+    Background:rgba(0,0,0,0.55);
+
+    Display:flex;
+    Justify-content:center;
+    Align-items:center;
+}
+
+.contenido-banner-3{
+    Text-align:center;
+    Color:white;
+}
+
+.contenido-banner-3 h1{
+    text-align: center;
+    color: white;
+    transform: translateY(10px);
+
+    Font-size:90px;
+
+    Letter-spacing:3px;
+
+    Line-height:1.1;
+
+    Text-shadow:3px 3px 10px black;
+}
+
+.linea-3{
+    Width:220px;
+    Height:2px;
+
+    Background:#5E079C;
+
+    Margin:25px auto;
+}
+
+.contenido-banner-3 p{
+    Font-size:24px;
+
+    Margin-bottom:35px;
+}
+
+.boton-3{
+    Padding:15px 35px;
+
+    Background:#5E079C;
+
+    Color:white;
+
+    Text-decoration:none;
+
+    Border-radius:20px;
+
+    Transition:0.3s;
+}
+
+.boton-3:hover{
+    Background:#A927F5;
+}
+
+/*PÁGINA DE INICIO*/
+
+.introd{
+
+Background:#161122;
+
+Padding:120px 8%;
+
+Color:white;
+
+}
+
+
+.libro-info{
+
+Display:flex;
+
+Flex-wrap:wrap;
+
+Gap:80px;
+
+Align-items:center;
+
+Justify-content:center;
+
+}
+
+
+.imagen-libro img{
+
+Width:320px;
+
+Border-radius:25px;
+
+Box-shadow:
+
+0 0 40px rgba(94,7,156,.45);
+
+Transition:.4s;
+
+}
+
+
+.imagen-libro img:hover{
+
+Transform:
+
+Scale(1.04);
+
+}
+
+
+.texto-libro{
+
+Max-width:650px;
+
+}
+
+
+.texto-libro h2{
+
+Font-size:55px;
+
+Margin-bottom:20px;
+
+}
+
+
+.linea-inicio{
+
+Width:180px;
+
+Height:4px;
+
+Background:#5E079C;
+
+margin: 0 auto 35px auto;
+
+Border-radius:20px;
+
+}
+
+
+.texto-libro p{
+
+Font-size:22px;
+
+Line-height:1.9;
+
+Color:#dadada;
+
+Margin-bottom:25px;
+
+}
+
+
+.botones-inicio{
+
+Display:flex;
+
+Gap:20px;
+
+Margin-top:40px;
+
+Flex-wrap:wrap;
+
+}
+
+
+.btn-principal{
+
+Background:#5E079C;
+
+Padding:15px 30px;
+
+Border-radius:25px;
+
+Color:white;
+
+Text-decoration:none;
+
+Transition:.3s;
+
+}
+
+
+.btn-principal:hover{
+
+Background:#7d22c9;
+
+}
+
+
+.btn-secundario{
+
+Border:
+
+2px solid #5E079C;
+
+Padding:15px 30px;
+
+Border-radius:25px;
+
+Text-decoration:none;
+
+Color:white;
+
+Transition:.3s;
+
+}
+
+
+.btn-secundario:hover{
+
+Background:#5E079C;
+
+}
+
+
+.destacados{
+
+Background:#090811;
+
+Padding:120px 8%;
+
+Text-align:center;
+
+Color:white;
+
+}
+
+
+.destacados h2{
+
+Font-size:55px;
+
+Margin-bottom:20px;
+
+}
+
+
+.bloques{
+
+Display:flex;
+
+Justify-content:center;
+
+Gap:35px;
+
+Flex-wrap:wrap;
+
+Margin-top:80px;
+
+}
+
+
+.bloque{
+
+Background:#171325;
+
+Width:320px;
+
+Padding:35px;
+
+Border-radius:25px;
+
+Box-shadow:
+
+0 0 25px rgba(94,7,156,.25);
+
+Transition:.3s;
+
+}
+
+
+.bloque:hover{
+
+Transform:
+
+translateY(-10px);
+
+box-shadow:
+
+0 0 35px rgba(94,7,156,.55);
+
+}
+
+
+.icono{
+
+Font-size:50px;
+
+Margin-bottom:25px;
+
+}
+
+
+.bloque h3{
+
+Color:#D99CFF;
+
+Margin-bottom:20px;
+
+}
+
+
+.bloque p{
+
+Line-height:1.8;
+
+Font-size:18px;
+
+Color:#d9d9d9;
+
+}
+
+/*PÁGINA DE PERSONAJES*/
+
+.zona-personajes{
+
+background:#090811;
+
+padding-top:100px;
+
+padding-bottom:120px;
+
+padding-left:8%;
+
+padding-right:8%;
+
+}
+
+
+.titulo-zona{
+
+text-align:center;
+
+color:white;
+
+margin-bottom:70px;
+
+}
+
+
+.titulo-zona h2{
+
+font-size:60px;
+
+margin-bottom:20px;
+
+}
+
+
+.barra-morada{
+
+width:180px;
+
+height:4px;
+
+background:#5E079C;
+
+margin:auto;
+
+margin-bottom:30px;
+
+border-radius:10px;
+
+}
+
+
+.titulo-zona p{
+
+font-size:22px;
+
+color:#d0d0d0;
+
+max-width:700px;
+
+margin:auto;
+
+line-height:1.7;
+
+}
+
+
+.contenedor-cards{
+
+display:flex;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:35px;
+
+}
+
+
+.carta-personaje{
+
+width:280px;
+
+background:#171325;
+
+border-radius:25px;
+
+padding:25px;
+
+text-align:center;
+
+box-shadow:
+
+0 0 25px
+
+rgba(94,7,156,.25);
+
+transition:.35s;
+
+}
+
+
+.carta-personaje:hover{
+
+transform:
+
+translateY(-10px);
+
+box-shadow:
+
+0 0 35px
+
+rgba(94,7,156,.6);
+
+}
+
+
+.imagen-personaje{
+
+height:220px;
+
+overflow:hidden;
+
+border-radius:18px;
+
+margin-bottom:20px;
+
+}
+
+
+.imagen-personaje img{
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+display:block;
+
+}
+
+
+.carta-personaje h3{
+
+color:#d18cff;
+
+font-size:28px;
+
+margin-bottom:15px;
+
+}
+
+
+.carta-personaje p{
+
+color:white;
+
+font-size:18px;
+
+line-height:1.6;
+
+}
+
+/*PÁGINA DE LEYENDAS*/
+
+.zona-leyendas{
+
+Background:#090811;
+
+Padding:100px 8%;
+
+Color:white;
+
+}
+
+
+.intro-leyendas{
+
+Text-align:center;
+
+Margin-bottom:90px;
+
+}
+
+
+.intro-leyendas h2{
+
+Font-size:60px;
+
+Margin-bottom:20px;
+
+}
+
+
+.barra-leyenda{
+
+Width:180px;
+
+Height:4px;
+
+Background:#5E079C;
+
+Margin:25px auto;
+
+Border-radius:10px;
+
+}
+
+
+.intro-leyendas p{
+
+Font-size:22px;
+
+Max-width:850px;
+
+Margin:auto;
+
+Line-height:1.8;
+
+Color:#d8d8d8;
+
+}
+
+
+.grid-leyendas{
+
+Display:grid;
+
+Grid-template-columns:
+
+Repeat(auto-fit,minmax(420px,1fr));
+
+Gap:40px;
+
+}
+
+
+.tarjeta-leyenda{
+
+Background:#171325;
+
+Padding:30px;
+
+Border-radius:25px;
+
+Box-shadow:
+
+0 0 25px rgba(94,7,156,.25);
+
+Transition:.35s;
+
+}
+
+
+.tarjeta-leyenda:hover{
+
+Transform:
+
+translateY(-10px);
+
+box-shadow:
+
+0 0 35px rgba(94,7,156,.6);
+
+}
+
+
+.imagen-leyenda{
+
+Height:250px;
+
+Overflow:hidden;
+
+Border-radius:18px;
+
+Margin-bottom:25px;
+
+}
+
+
+.imagen-leyenda img{
+
+Width:100%;
+
+Height:100%;
+
+Object-fit:cover;
+
+Display:block;
+
+}
+
+
+.tarjeta-leyenda h3{
+
+Font-size:30px;
+
+Color:#D18CFF;
+
+Margin-bottom:20px;
+
+}
+
+
+.tarjeta-leyenda p{
+
+Font-size:18px;
+
+Line-height:1.9;
+
+Color:#eeeeee;
+
+}
+
+
+.dato-cultural{
+
+Margin-top:120px;
+
+Text-align:center;
+
+}
+
+
+.dato-cultural h2{
+
+Font-size:50px;
+
+}
+
+
+.dato-cultural p{
+
+Font-size:22px;
+
+Max-width:850px;
+
+Margin:auto;
+
+Line-height:1.8;
+
+Color:#d4d4d4;
+
+}
+
+/*PIE DE PÁGINA*/
+
+.footer {
+  position: relative;
+  width: 100%;
+  background: #5E079C;
+  min-height: 100px;
+  padding: 5px 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.social-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin: 10px 5px;
+  flex-wrap: wrap;
+}
+
+.icon-elem {
+  list-style: none;
+}
+
+.icon {
+  color: white;
+  font-size: 32px;
+  display: inline-block;
+  margin: 0 10px;
+  transition: 0.5s;
+}
+
+.icon:hover {
+  transform: translateY(-10px);
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  align-items: center;
+  margin: 10px 0;
+  flex-wrap: wrap;
+}
+
+.menu-elem {
+  list-style: none;
+}
+.menu-icon {
+  color: white;
+  font-size: 20px;
+  display: inline-block;
+  text-decoration: none;
+  margin: 5px 10px;
+  opacity: 0.5;
+  transition: 0.3s;
+}
+
+.menu-icon:hover {
+  opacity: 1;
+}
+
+.text {
+  color: white;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+/* RESPONSIVE*/
+
+/* IMÁGENES */
+
+Img{
+
+Max-width:100%;
+
+Height:auto;
+
+}
+
+
+/* TABLETS */
+
+@media screen and (max-width:1024px){
+
+Header{
+
+Padding:12px 25px;
+
+}
+
+.logo img{
+
+Height:45px;
+
+}
+
+.nombre-pag h2{
+
+Font-size:13px;
+
+}
+
+Nav ul{
+
+Gap:10px;
+
+}
+
+Nav ul li a{
+
+Padding:7px 12px;
+
+Font-size:13px;
+
+}
+
+.contenido-banner-1 h1,
+.contenido-banner-2 h1,
+.contenido-banner-3 h1{
+
+Font-size:65px;
+
+}
+
+.contenido-banner-1 p,
+.contenido-banner-2 p,
+.contenido-banner-3 p{
+
+Font-size:20px;
+
+}
+
+.texto-libro h2{
+
+Font-size:45px;
+
+}
+
+.texto-libro p{
+
+Font-size:19px;
+
+}
+
+.libro-info{
+
+Gap:50px;
+
+}
+
+.grid-leyendas{
+
+Grid-template-columns:
+
+Repeat(2,1fr);
+
+}
+
+.titulo-zona h2,
+.intro-leyendas h2,
+.destacados h2{
+
+Font-size:50px;
+
+}
+
+}
+
+
+/* CELULARES */
+
+@media screen and (max-width:768px){
+
+Header{
+
+Padding:10px 12px;
+
+Display:flex;
+
+Justify-content:space-between;
+
+Align-items:center;
+
+Flex-direction:row;
+
+}
+
+.logo{
+
+Display:flex;
+
+Align-items:center;
+
+Gap:8px;
+
+}
+
+.logo img{
+
+Height:35px;
+
+}
+
+.nombre-pag h2{
+
+Font-size:9px;
+
+Line-height:1;
+
+}
+
+Nav{
+
+Margin-right:0;
+
+}
+
+Nav ul{
+
+Display:flex;
+
+Gap:5px;
+
+Padding:0;
+
+Margin:0;
+
+Flex-wrap:nowrap;
+
+}
+
+Nav ul li a{
+
+Padding:5px 8px;
+
+Font-size:10px;
+
+Border-radius:14px;
+
+}
+
+.contenido-banner-1 h1,
+.contenido-banner-2 h1,
+.contenido-banner-3 h1{
+
+Font-size:42px;
+
+Padding:0 15px;
+
+}
+
+.contenido-banner-1 p,
+.contenido-banner-2 p,
+.contenido-banner-3 p{
+
+Font-size:17px;
+
+Padding:0 15px;
+
+}
+
+.boton-1,
+.boton-2,
+.boton-3{
+
+Padding:10px 18px;
+
+Font-size:13px;
+
+}
+
+.texto-libro h2{
+
+Font-size:34px;
+
+Text-align:center;
+
+}
+
+.texto-libro p{
+
+Font-size:17px;
+
+Text-align:center;
+
+}
+
+.libro-info{
+
+Flex-direction:column;
+
+Gap:35px;
+
+}
+
+.botones-inicio{
+
+Justify-content:center;
+
+}
+
+.imagen-libro img{
+
+Width:220px;
+
+}
+
+.grid-leyendas{
+
+Grid-template-columns:1fr;
+
+}
+
+.contenedor-cards{
+
+Justify-content:center;
+
+}
+
+.carta-personaje{
+
+Width:100%;
+
+Max-width:340px;
+
+}
+
+.tarjeta-leyenda{
+
+Width:100%;
+
+}
+
+.bloques{
+
+Flex-direction:column;
+
+Align-items:center;
+
+}
+
+.bloque{
+
+Width:100%;
+
+Max-width:340px;
+
+}
+
+.titulo-zona h2,
+.intro-leyendas h2,
+.destacados h2{
+
+Font-size:42px;
+
+}
+
+.footer{
+
+Padding:20px;
+
+}
+
+.text{
+
+Font-size:16px;
+
+}
+
+}
+
+
+/* CELULARES PEQUEÑOS */
+
+@media screen and (max-width:480px){
+
+Header{
+
+Padding:8px;
+
+}
+
+.logo img{
+
+Height:28px;
+
+}
+
+.nombre-pag h2{
+
+Font-size:7px;
+
+}
+
+Nav ul{
+
+Gap:3px;
+
+}
+
+Nav ul li a{
+
+Padding:4px 6px;
+
+Font-size:8px;
+
+}
+
+.contenido-banner-1 h1,
+.contenido-banner-2 h1,
+.contenido-banner-3 h1{
+
+Font-size:30px;
+
+}
+
+.contenido-banner-1 p,
+.contenido-banner-2 p,
+.contenido-banner-3 p{
+
+Font-size:14px;
+
+}
+
+.boton-1,
+.boton-2,
+.boton-3{
+
+Font-size:11px;
+
+Padding:8px 14px;
+
+}
+
+.texto-libro h2{
+
+Font-size:27px;
+
+}
+
+.texto-libro p{
+
+Font-size:15px;
+
+}
+
+.titulo-zona h2,
+.intro-leyendas h2,
+.destacados h2{
+
+Font-size:34px;
+
+}
+
+.tarjeta-leyenda h3{
+
+Font-size:22px;
+
+}
+
+.carta-personaje h3{
+
+Font-size:22px;
+
+}
+
+.text{
+
+Font-size:14px;
+
+}
+
+}
